@@ -19,3 +19,10 @@ Le développement est fortement dépendant des besoins de mon travail, le module
 
 ##version 1.0
 * écrire les tests (si possible, ne pas commencer au dernier moment...)
+
+# Pour le futur
+
+##version 2.0
+* séparer les bases de données
+    * crypter les données cliniques
+    * faciliter la suppression de données particulières en cas de demande
