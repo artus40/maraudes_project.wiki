@@ -1,0 +1,21 @@
+# Planning
+Voici la liste des fonctionnalités prévues. Dans l'idéal, la version 1.0 devrait être atteinte avant l'été 2017.
+
+Le développement est fortement dépendant des besoins de mon travail, le module `statistiques` par exemple **devra impérativement** être prêt pour le printemps 2017 aifn de nous aider dans la réalisation du bilan annuel.
+
+##version 0.1b
+* ajout du module `maraudes`
+* ajout du module `suivi`
+* ajout du module `utilisateurs`
+* ajout du module `website`
+
+##version 0.2
+* Vigilance : aide-mémoire pour se rester attentif aux sujets qui nécessite une vigilance particulière. 
+     * mettre/enlever un sujet de la liste vigilance
+     * consultation facile (voire "passive") de la liste en début de maraude
+
+##version 0.6
+* ajout du module `statistiques`
+
+##version 1.0
+* écrire les tests (si possible, ne pas commencer au dernier moment...)
