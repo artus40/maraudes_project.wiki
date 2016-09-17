@@ -12,7 +12,7 @@ Les objectifs principaux sont :
 - faciliter la plannification et l'organisation des maraudes
 
 ## Planning
-[Voir les fonctionnalités prévues](_planning)
+[Voir les fonctionnalités prévues](Planning)
 
 ## Installation
 L'application est simplement un projet Django. Pour l'installer, python 3 et django >= 1.9 sont requis.
