@@ -4,6 +4,7 @@ Le développement est fortement dépendant des besoins de mon travail, le module
 
 ##version 0.1b
 * ajout du module `maraudes`
+* ajout du module `sujets`
 * ajout du module `suivi`
 * ajout du module `utilisateurs`
 * ajout du module `website`
