@@ -3,11 +3,7 @@ Voici la liste des fonctionnalités prévues. Dans l'idéal, la version 1.0 devr
 Le développement est fortement dépendant des besoins de mon travail, le module `statistiques` par exemple **devra impérativement** être prêt pour le printemps 2017 aifn de nous aider dans la réalisation du bilan annuel.
 
 ##version 0.1b
-* ajout du module `maraudes`
-* ajout du module `sujets`
-* ajout du module `suivi`
-* ajout du module `utilisateurs`
-* ajout du module `website`
+* ajout des modules `maraudes`, `sujets`, `notes`, `suivi`, `utilisateurs`, `website`
 
 ##version 0.2
 * Vigilance : aide-mémoire pour se rester attentif aux sujets qui nécessite une vigilance particulière. 
