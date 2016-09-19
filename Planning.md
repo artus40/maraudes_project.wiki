@@ -6,6 +6,9 @@ Le développement est fortement dépendant des besoins de mon travail, le module
 * ajout des modules `maraudes`, `sujets`, `notes`, `suivi`, `utilisateurs`, `website`
 
 ##version 0.2
+* doit être utilisable au quotidien, les versions suivantes, jusqu'à la 1.0, ne devront pas casser la base de données
+
+##version 0.4
 * Vigilance : aide-mémoire pour se rester attentif aux sujets qui nécessite une vigilance particulière. 
      * mettre/enlever un sujet de la liste vigilance
      * consultation facile (voire "passive") de la liste en début de maraude
