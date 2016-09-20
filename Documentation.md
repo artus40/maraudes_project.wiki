@@ -21,6 +21,7 @@ Enfin, deux méthodes sont importantes :
 
 #### modèle `Planning`
 La classe `Planning` permet de faciliter la plannification des maraudes. Chaque instance de la classe `Planning` représente un jour (`week_day`) et un `horaire` auxquels sont régulièrement programmées les maraudes.
+
 La méthode de classe `get_planning` renvoie simplement l'ensemble des instances enregistrées de `Planning`. 
 La méthode de classe `get_maraudes_days_for_month` renvoie les couples jour/horaire de chaque maraude pour le **mois et l'année** donnés.
 
