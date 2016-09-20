@@ -12,8 +12,8 @@ Les champs de données sont :
 - `date` : date de la maraude (requis)
 - `heure_debut` : heure de début (requis)
 - `heure_fin` : heure de fin. Peut être nul, lorsque ce champ est renseigné, cela veut dire que la maraude est terminée (et normalement le compte-rendu est rédigé)
-- `referent` : personne qui est le fil conducteur, présente par défaut à toute maraude. Il est cependant possible de choisir un autre professionnel.
-- `binome` : second professionnel pour cette maraude. Il ne peut jamais être le référent.
+- `referent` : personne qui est le fil conducteur, présente par défaut à toute maraude. Il est cependant possible de choisir un autre professionnel. (requis)
+- `binome` : second professionnel pour cette maraude. Il ne peut jamais être le référent. (requis)
 
 Enfin, deux méthodes sont importantes : 
 - `est_terminee` : renvoie `True` si la maraude est terminée, c'est à dire si l'heure de fin est renseignée. L'heure de fin est en effet automatiquement enregistrée lors de la finalisation du compte-rendu.
