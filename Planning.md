@@ -1,6 +1,6 @@
 Voici la liste des fonctionnalités prévues. Dans l'idéal, la version 1.0 devrait être atteinte avant l'été 2017.
 
-Le développement est fortement dépendant des besoins de mon travail, le module `statistiques` par exemple **devra impérativement** être prêt pour le printemps 2017 aifn de nous aider dans la réalisation du bilan annuel.
+Le développement est fortement dépendant des besoins de mon travail, le module `statistiques` par exemple **devra impérativement** être prêt pour le printemps 2017 afin de nous aider dans la réalisation du bilan annuel.
 
 ##version 0.1b
 * ajout des modules `maraudes`, `sujets`, `notes`, `suivi`, `utilisateurs`, `website`
