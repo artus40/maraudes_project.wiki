@@ -16,7 +16,7 @@ Les champs de données sont :
 - `binome` : second professionnel pour cette maraude. Il ne peut jamais être le référent. (requis)
 
 Enfin, deux méthodes sont importantes : 
-- `est_terminee` : renvoie `True` si la maraude est terminée, c'est à dire si l'heure de fin est renseignée. L'heure de fin est en effet automatiquement enregistrée lors de la finalisation du compte-rendu.
+- `est_terminee` : renvoie `True` si la maraude est terminée, c'est à dire si l'heure de fin est renseignée. *L'heure de fin est en effet automatiquement enregistrée lors de la finalisation du compte-rendu.*
 - `est_passee` : indique si la maraude est passée. Si elle est passée mais n'est pas terminée, alors c'est que le compte-rendu n'est pas rédigé et que l'on est donc *en retard*
 
 #### modèle `Planning`
