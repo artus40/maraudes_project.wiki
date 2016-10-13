@@ -2,4 +2,7 @@
 * [Utilisateurs](#utilisateurs)
 * [Maraudes](#maraudes)
     * [Plannification des maraudes](#planification-des-maraudes)
-    * [Compte-rendus](#redaction-des-compte-rendus)
+    * [Compte-rendus](#rédaction-des-compte-rendus)
+
+* [Sujets](#sujets)
+* [Notes](#notes)
