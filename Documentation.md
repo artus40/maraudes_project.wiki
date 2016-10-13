@@ -62,6 +62,28 @@ la valeur du champ donné par `key_field` (ce doit être un champ valide du mod�
 
 ## Sujets
 
+Le module `sujets` est très élémentaire. Il définit le modèle `Sujet` qui représente une personne rencontrée dans le cadre des maraudes.
+
+Pour le moment, il contient également les champs de données qui seront utilisés pour faire des études statistiques. Ceux-ci sont destinés à être déplacés vers le module `statistiques` lorsqu'il sera prêt.
+
 ## Notes
+
+Le module `notes` est plus intéressant. Il offre une généralisation du concept de `Note` qui est utilisé par plusieurs modules (`maraudes`, `suivi`).
+
+### modèle `Note`
+
+Une `Note` est un court texte concernant un `Sujet`. La classe de base contient les champs : 
+- `sujet` : instance de `Sujet` liée à cette note.
+- `text` : texte de la note.
+- `created_by`, `created_date`, `created_time` : auteur, date et heure de création.
+
+Trois méthodes permettent aux classes héritant de `Note` de personnaliser la valeur des trois champs de création.
+Il suffit de surcharger l'une ou l'ensemble des méthodes `note_author()`, `note_date()`, `note_time()` dans la classe enfant.
+
+Deux autres méthodes permettent de gérer l'affichage des notes (voir les template tags) : 
+- `note_bg_colors(self)`: doit renvoyer un tuple de longueur 2 contenant le nom de la couleur d'arrière plan puis le nom de la couleur d'arrière-plan des labels. La couleur doit être un nom valide de Bootstrap.
+- `note_labels(self)`: doit renvoyer une liste d'objets qui seront convertis en labels bootstrap pour l'affichage de la note. 
+Ces méthodes sont utilisées pour définir la valeur des attributes `bg_colors` et `labels`.
+
 
 ## Suivi
