@@ -85,5 +85,10 @@ Deux autres méthodes permettent de gérer l'affichage des notes (voir les templ
 - `note_labels(self)`: doit renvoyer une liste d'objets qui seront convertis en labels bootstrap pour l'affichage de la note. 
 Ces méthodes sont utilisées pour définir la valeur des attributes `bg_colors` et `labels`.
 
+### Les formulaires
+
+### Le mixin `NoteFormMixin`
+
+### Les template tags
 
 ## Suivi
