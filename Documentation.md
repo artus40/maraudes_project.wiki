@@ -43,6 +43,10 @@ Méthodes :
 - `groupe_ou_individu()`: renvoie 'Aucun', 'Individu' ou 'Groupe' selon le nombre d'observations liées.
 - `get_sujets()`: renvoie la liste des instances de `Sujet` liées au observation de cette rencontre.
 
+#### modèle `Observation(Note)`
+
+Une observation est une classe héritant de `Note` (voir module `notes` plus bas).
+
 #### modèle `CompteRendu`
 `CompteRendu` est une classe proxy dédiée à la gestion des notes liées à une instance de `Maraude`.
 
