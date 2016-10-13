@@ -29,8 +29,32 @@ La méthode de classe `get_maraudes_days_for_month` renvoie les couples jour/hor
 L'intérêt du logiciel est de pouvoir rédiger les compte-rendus de maraude, c'est-à-dire l'ensemble des rencontres qui ont été réalisées dans le cadre d'une maraude. 
 #### modèle `Rencontre`
 
+Le compte-rendu d'une maraude consiste en la description des différentes rencontres qui ont pris place dans cette maraude.
+Le modèle `Rencontre` représente la rencontre avec une ou plusieurs personnes. Une rencontre est une collection
+d'instances du modèle `Observation`. Elle peut contenir aucune, une ou plusieurs observation(s).
+
+Champs : 
+- `maraude`: instance de `Maraude` qui contient cette rencontre
+- `lieu`: clé vers le `Lieu` de la rencontre
+- `heure_debut`
+- `duree`: en minutes
+
+Méthodes : 
+- `groupe_ou_individu()`: renvoie 'Aucun', 'Individu' ou 'Groupe' selon le nombre d'observations liées.
+- `get_sujets()`: renvoie la liste des instances de `Sujet` liées au observation de cette rencontre.
+
 #### modèle `CompteRendu`
 `CompteRendu` est une classe proxy dédiée à la gestion des notes liées à une instance de `Maraude`.
+
+Elle permet d'itérer sur l'ensemble des rencontres liées à l'instance de `Maraude`
+
+Elle offre également quelques méthodes supplémentaires : 
+- `rencontre_count()`: renvoie le nombre de rencontres liées.
+- `observation_count()`: renvoie le nombre total d'observations liées aux rencontres.
+- `get_observations(order='heure_debut', reverse=False)`: renvoie la liste des observations, triées selon le champ donné en 'order' (par défaut, 'heure_debut'). La liste peut être inversée en passant le paramètre `reverse` à `True`
+- `as_list(order='heure_debut', reverse=False)`: renvoie la liste des rencontres.
+- `as_dict(key_field="lieu")` : renvoie un dictionnaire contenant les tuples (rencontre, observations), triées selon
+la valeur du champ donné par `key_field` (ce doit être un champ valide du modèle `Rencontre`).
 
 ## Sujets
 
