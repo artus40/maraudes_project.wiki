@@ -1,4 +1,5 @@
 ##[Accueil](https://github.com/artus40/maraudes_project/wiki)
+##[Installation](Installation)
 ##[Documentation](https://github.com/artus40/maraudes_project/wiki/Documentation)
 * [Utilisateurs](https://github.com/artus40/maraudes_project/wiki/Documentation#utilisateurs)
 * [Maraudes](https://github.com/artus40/maraudes_project/wiki/Documentation#maraudes)
