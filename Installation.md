@@ -29,24 +29,32 @@ project_name/
     utilisateurs/
     website/
     manage.py
+    requirements.txt
     ...
 ```
+
+Installer les dépendances
+-------------------------
+
+Si ce n'est pas déjà fait, vous devrez installer les dépendances qui sont listées dans le fichier `requirements.txt` à la racine des sources.  
+Vous pouvez bien sûr les installer toutes d'un coup :
+> pip3 install -r requirements.txt
 
 Préparer la base de donnée
 --------------------------
 
 4. Préparer la migration
-> python manage.py makemigrations maraudes suivi sujets notes utilisateurs website
+> python3 manage.py makemigrations maraudes suivi sujets notes utilisateurs website
 
 5. Appliquer la migration
-> python manage.py migrate
+> python3 manage.py migrate
 
 Créer un administrateur
 -----------------------
 
 5. Créer un super-utilisateur
-> python manage.py createsuperuser
+> python3 manage.py createsuperuser
 
 6. C'est parti, vous pouvez lancer l'application en local.
-> python manage.py runserver
+> python3 manage.py runserver
 
