@@ -11,7 +11,7 @@ Voici la marche à suivre pour installer l'application. Si vous ne connaissez pa
 3. Renommer le fichier `settings.py` créé par `django-admin` en `base_settings.py`. Vous pouvez choisir un autre nom, il faudra alors modifier la ligne d'import dans le fichier `settings.py` fourni dans les sources.
 
 4. Déplacer les fichiers `settings.py` et `urls.py` à la racine des sources vers le dossier de configuration `project_name`. Écraser le fichier `urls.py` par défaut.  
-NB : Ces fichiers ne sont pas encore inclus dans la version beta, il faut les télécharger depuis le dépôt Github.
+__NB : Ces fichiers ne sont pas encore inclus dans la version beta, il faut les télécharger depuis le dépôt Github.__
 
 Votre projet devrait maintenant ressembler à ceci :
 
