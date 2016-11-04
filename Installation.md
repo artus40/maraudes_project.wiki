@@ -3,11 +3,11 @@ Installation
 
 1. Créer un projet Django : `django-admin startproject project_name`
 
-2. Renommer le fichier `project_name/settings.py` en `project_name/base_settings.py`
+2. Renommer le fichier `project_name/settings.py` en `project_name/base_settings.py`. Vous pouvez choisir un autre nom, il faudra alors modifier la ligne d'import dans le fichier `settings.py` fourni dans les sources.
 
 3. Copier les sources dans le dossier `project_name` nouvellement crée.
 
-4. Copier les fichiers `settings.py` et `urls.py` du dossier `install` dans le dossier `project_name`
+4. Déplacer les fichiers `settings.py` et `urls.py` à la racine des sources vers le dossier `project_name`. Écraser le fichier `urls.py` par défaut.
 
 5. Créer un super-utilisateur : `python manage.py createsuperuser`
 
