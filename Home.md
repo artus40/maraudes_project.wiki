@@ -17,5 +17,6 @@ Les objectifs principaux sont :
 ## Installation
 
 L'application est simplement un projet Django. Pour l'installer, python 3 et django >= 1.9 sont requis.
-Jetez un coup d'oeil à requirements.txt pour vérifier également les dépendances (installables grâce à pip)
+Jetez un coup d'oeil à requirements.txt pour vérifier également les dépendances (installables grâce à pip).
+
 [Instructions détaillées](Installation)
