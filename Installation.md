@@ -58,3 +58,7 @@ Créer un administrateur
 6. C'est parti, vous pouvez lancer l'application en local.
 > python3 manage.py runserver
 
+Utiliser l'application
+----------------------
+
+7. Il suffit de vous rendre à l'adresse `localhost:8000`. Le couple pseudo/mot de passe de l'administrateur permettent de vous connecter à l'application, mais aussi à la partie administration `localhost:8000/admin/`
