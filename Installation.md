@@ -8,9 +8,9 @@ Voici la marche à suivre pour installer l'application. Si vous ne connaissez pa
 
 2. Copier les sources à la racine du dossier `project_name` nouvellement créé.
 
-3. Renommer le fichier `settings.py` créé par `django-admin` en `base_settings.py`. Vous pouvez choisir un autre nom, il faudra alors modifier la ligne d'import dans le fichier `settings.py` fourni dans les sources.
+3. Renommer le fichier `settings.py` créé par `django-admin` en `base_settings.py`. Vous pouvez choisir un autre nom, il faudra alors modifier la [ligne d'import dans le fichier `settings.py` fourni dans les sources](https://github.com/artus40/maraudes_project/blob/master/settings.py#L2).
 
-4. Déplacer les fichiers `settings.py` et `urls.py` à la racine des sources vers le dossier de configuration `project_name`. Écraser le fichier `urls.py` par défaut.  
+4. Déplacer les fichiers `settings.py` et `urls.py` depuis la racine des sources vers le dossier de configuration `project_name`. Écraser le fichier `urls.py` par défaut.  
 _NB : Ces fichiers ne sont pas encore inclus dans la version beta, il faut les télécharger depuis le dépôt Github._
 
 Votre projet devrait maintenant ressembler à ceci :
