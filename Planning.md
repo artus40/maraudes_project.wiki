@@ -27,5 +27,5 @@ Le développement est fortement dépendant des besoins de mon travail, le module
 
 ##version 2.0
 * séparer les bases de données
-    * crypter les données cliniques
+    * crypter les données cliniques (see: https://django-cryptography.readthedocs.io/en/latest/)
     * faciliter la suppression de données particulières en cas de demande
