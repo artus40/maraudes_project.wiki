@@ -9,12 +9,16 @@ Le développement est fortement dépendant des besoins de mon travail, le module
 * doit être utilisable au quotidien, les versions suivantes, jusqu'à la 1.0, ne devront pas casser la base de données
 
 ##version 0.4
+* ajout du module `statistiques`
+
+##version 0.6
+* revoir l'organisation des modules:
+    * isoler 'compte_rendu' à l'intérieur des maraudes
 * Vigilance : aide-mémoire pour se rester attentif aux sujets qui nécessite une vigilance particulière. 
      * mettre/enlever un sujet de la liste vigilance
      * consultation facile (voire "passive") de la liste en début de maraude
 
-##version 0.6
-* ajout du module `statistiques`
+
 
 ##version 1.0
 * écrire les tests (si possible, ne pas commencer au dernier moment...)
